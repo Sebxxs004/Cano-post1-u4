@@ -1,0 +1,168 @@
+:root {
+  --fondo: #f4f7fb;
+  --texto: #1d2a36;
+  --primario: #0e7490;
+  --primario-oscuro: #155e75;
+  --borde: #d7e1ec;
+  --tarjeta: #ffffff;
+  --sombra: rgba(15, 23, 42, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: radial-gradient(circle at top right, #e6f7fb, var(--fondo));
+  color: var(--texto);
+  min-height: 100vh;
+  padding: 24px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+h1 {
+  margin: 0;
+}
+
+#controles,
+#filtros {
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 6px 18px var(--sombra);
+  margin: 0 auto 14px;
+  max-width: 960px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+#controles input,
+#controles select,
+#controles button,
+.btn-filtro {
+  border-radius: 8px;
+  border: 1px solid var(--borde);
+  padding: 10px 12px;
+  font-size: 0.95rem;
+}
+
+#controles input,
+#controles select {
+  flex: 1 1 220px;
+}
+
+#btn-agregar,
+.btn-filtro {
+  cursor: pointer;
+}
+
+#btn-agregar {
+  background: var(--primario);
+  border-color: var(--primario);
+  color: #fff;
+}
+
+#btn-agregar:hover {
+  background: var(--primario-oscuro);
+}
+
+.btn-filtro.activo {
+  background: #ccf0ff;
+  border-color: #8ad8f0;
+  font-weight: 700;
+}
+
+#galeria {
+  max-width: 960px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.tarjeta {
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  box-shadow: 0 6px 18px var(--sombra);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.badge {
+  display: inline-block;
+  width: fit-content;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.categoria-tecnologia .badge {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.categoria-ciencia .badge {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.categoria-arte .badge {
+  background: #fce7f3;
+  color: #9d174d;
+}
+
+.tarjeta h3 {
+  margin: 0;
+}
+
+.tarjeta p {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.btn-eliminar {
+  margin-top: 4px;
+  align-self: flex-start;
+  border: 1px solid #fecaca;
+  background: #fee2e2;
+  color: #7f1d1d;
+  border-radius: 8px;
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.btn-eliminar:hover {
+  background: #fecaca;
+}
+
+.oculta {
+  display: none;
+}
+
+#contador {
+  max-width: 960px;
+  margin: 0 auto 10px;
+  font-weight: 700;
+}
+
+.mensaje-vacio {
+  grid-column: 1 / -1;
+  text-align: center;
+  background: #fff9db;
+  border: 1px dashed #facc15;
+  border-radius: 12px;
+  padding: 16px;
+}
